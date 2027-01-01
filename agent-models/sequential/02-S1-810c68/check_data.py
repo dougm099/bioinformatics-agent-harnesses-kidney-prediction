@@ -1,0 +1,22 @@
+import pandas as pd
+import numpy as np
+import sys
+
+# Read the CSV file
+df = pd.read_csv(sys.argv[1])
+
+# Print basic info about the dataset
+print("Dataset shape:", df.shape)
+print("Number of samples:", df.shape[0])
+print("Number of features (excluding sample_id):", df.shape[1]-1)
+print("Label distribution:")
+print(df['label'].value_counts())
+
+# Check for missing values
+print("\nMissing values per column:")
+missing_values = df.isnull().sum()
+print(missing_values[missing_values > 0])
+
+# Check basic statistics
+print("\nBasic statistics:")
+print(df.describe())

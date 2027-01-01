@@ -1,0 +1,7 @@
+{
+  "split": "test",
+  "auroc": 0.8542,
+  "label_agreement": 1.0,
+  "data_file": "GSE14346.csv",
+  "predictions": "test_predictions.csv"
+}

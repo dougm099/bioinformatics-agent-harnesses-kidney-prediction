@@ -109,3 +109,13 @@ implement the benchmark harness and analysis tooling, working from the
 author's design specifications. The author designed the study, made all
 methodological decisions, reviewed and executed all code, and takes full
 responsibility for the analysis and its results.
+
+## Turned-in project artifacts
+
+This repo also carries the course-project submission artifacts:
+`agent-models/` (the 16 completed agent-built pipelines — 12 sequential,
+4 parallel — with their code, dev/test metrics, and MANIFEST.csv),
+`human-baseline/`, `project-notebook.ipynb`, `score.py`,
+`baseline_dev_predictions.csv`, and `presentation.pptx`. The GEO
+datasets (66 MB) and presentation video (108 MB) are not in git; the
+datasets are public at NCBI GEO (GSE15296, GSE14346).
